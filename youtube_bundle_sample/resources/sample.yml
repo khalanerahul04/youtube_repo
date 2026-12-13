@@ -1,0 +1,15 @@
+resources:
+  jobs:
+    New_Job_2026_12_14_00_10_27:
+      name: New Job 2026-12-14 00:10:27
+      tasks:
+        - task_key: sample
+          notebook_task:
+            notebook_path: ../src/notebooks/sample_yt.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
+    
+
+      
